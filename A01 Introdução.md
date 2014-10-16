@@ -1,4 +1,4 @@
-Nesta aula, vamso discutir e debater um pouco sobre os conceitos de [realidade virtual](#realidade-virtual) e [inteligência artificial](#inteligencia-artificial). O objetivo é construir um entendimento comum e saber mais sobre o estado da arte dessas áreas e como se aplicam a jogos.
+Nesta aula, vamso discutir e debater um pouco sobre os conceitos de [realidade virtual](#realidade-virtual) e [inteligência artificial](#inteligência-artificial). O objetivo é construir um entendimento comum e saber mais sobre o estado da arte dessas áreas e como se aplicam a jogos.
 
 ## Realidade virtual
 
