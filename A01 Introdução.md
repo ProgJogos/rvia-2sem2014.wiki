@@ -14,9 +14,11 @@ Enfim, depois dessa breve introdução conceitual, vamos falar um pouco do estad
 
 #### Head-tracking
 
-Um dos dispositivos mais acessíveis e clássicos de RV são os HMD (*[head-mounted displays](http://en.wikipedia.org/wiki/Head-mounted_display)*), óculos conectados a um computador com telas que permitem um grande ângulo de visão e com sensores que percebem o alinhamento da cabeça. O exemplo mais famoso é o [Oculus Rift](http://www.oculus.com/). Esse tipo de dispositivo é relativamente antigo, com exemplos desde os anos 7
+Um dos dispositivos mais acessíveis e clássicos de RV são os HMD (*[head-mounted displays](http://en.wikipedia.org/wiki/Head-mounted_display)*), óculos conectados a um computador com telas que permitem um grande ângulo de visão e com sensores que percebem o alinhamento da cabeça. O exemplo mais famoso é o [Oculus Rift](http://www.oculus.com/). 
 
 ![Enric Oculus Rift](https://dl.dropboxusercontent.com/u/18325132/IMGS/enric_oculus.jpg)
+
+Esse tipo de dispositivo é relativamente antigo, com exemplos desde os anos 1970. No entanto, por dificuldades técnicas (sensores, latência, persistência) e custos altos, nunca se tornou uma tecnologia viável em escala. Essa barreira tecnológica está sendo quebrada com essa nova geraçãod e dispositivos, como o Oculus Rift já citado.
 
 #### Interfaces imersivas de corpo inteiro
 
