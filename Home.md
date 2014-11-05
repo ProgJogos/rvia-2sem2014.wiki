@@ -3,11 +3,11 @@ Este repositório é um conjunto de textos e links sobre realidade virtual e int
 ---
 ### Aulas
 
-#### [[A01 Introdução]]
+#### [[A03 Inteligência artificial 1]]
 
 #### Aulas passadas
 
-Nenhuma, por enquanto.
++ [[A01 Introdução]]
 
 ---
 ### Praticidades
