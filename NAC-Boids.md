@@ -1,0 +1,1 @@
+A partir dos comportamentos já existentes no projeto `A05_Boids`, crie uma  cena em que um objeto *Gato* persegue e destrói objetos *Rato*. Utilize os comportamentos steering criados em sala e crie um script para cada tipo de objeto que controle quais desses comportamentos estão ativos.
